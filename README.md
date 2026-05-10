@@ -305,8 +305,20 @@ docs/tutorial.pdf
 ---
 
 # License
-
+```
 MIT License
+```
 
-```
-```
+---
+# AI-Assisted Development
+
+This project, including its documentation and build system,
+was developed with the assistance of generative AI tools.
+
+All generated content was manually reviewed, validated,
+adapted and technically verified during the development process.
+
+The tutorial included in this repository represents a synthesized
+and structured consolidation of the concepts, debugging steps,
+toolchain setup and real-world issues encountered while building
+a bare metal STM32 development environment.
